@@ -19,6 +19,7 @@
     "@ai-sdk/openai": "^2.0.75",
     "@pinia/nuxt": "^0.11.3",
     "@tanstack/vue-query": "^5.92.1",
+    "@vercel/analytics": "^2.0.1",
     "ai": "^5.0.105",
     "better-sqlite3": "^12.5.0",
     "nuxt": "^4.2.1",
